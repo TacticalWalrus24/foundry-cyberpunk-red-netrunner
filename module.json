@@ -1,0 +1,10 @@
+{
+  "id": "netrunner",
+  "title": "Netrunner",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "12",
+    "verified": "12"
+  },
+  "url": "https://github.com/TacticalWalrus24/foundry-cyberpunk-red-netrunner.git"
+}
